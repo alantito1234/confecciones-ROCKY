@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confecciones ROCKY — Su confianza es nuestra prioridad. Uniformes escolares a medida para el Colegio Hugo Dávila (Turno Mañana y Turno Tarde) en San Antonio Alto, Urbanización Forno, Calle 5, La Paz.">
+    <title>Confecciones ROCKY | Uniformes Colegio Hugo Dávila</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Preconnect & Google Fonts: Plus Jakarta Sans + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Partículas flotantes de fondo -->
+    <div id="particles-container" class="particles-container" aria-hidden="true"></div>
+
+    <!-- Navbar Sticky -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="nav-brand" aria-label="Confecciones ROCKY Inicio">
+                <img src="images/logo.png" alt="Logo Confecciones ROCKY" class="nav-logo">
+                <div class="nav-brand-text">
+                    <span class="brand-name">Confecciones <strong>ROCKY</strong></span>
+                    <span class="brand-sub">Colegio Hugo Dávila</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" aria-label="Navegación principal">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#colecciones" class="nav-link">Colecciones</a>
+                <a href="#turno-manana" class="nav-link">Turno Mañana</a>
+                <a href="#turno-tarde" class="nav-link">Turno Tarde</a>
+                <a href="#contacto" class="nav-cart-btn">🛒 Carrito (<span id="navCartCount">0</span>)</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+                <a href="#el-taller" class="nav-link">El Taller</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contacto" class="btn-nav-whatsapp btn-wa-green">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94zm5.45-7.45c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                    </svg>
+                    <span>WhatsApp</span>
+                </a>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú móvil -->
+        <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="#inicio" class="mobile-nav-link">1. Inicio</a>
+            <a href="#colecciones" class="mobile-nav-link">2. Colecciones</a>
+            <a href="#turno-manana" class="mobile-nav-link">3. Turno Mañana</a>
+            <a href="#turno-tarde" class="mobile-nav-link">4. Turno Tarde</a>
+            <a href="#contacto" class="mobile-nav-link">5. Contacto y Mi Carrito</a>
+            <a href="#el-taller" class="mobile-nav-link">6. El Taller</a>
+            <a href="#proceso" class="mobile-nav-link">7. El Proceso Creativo</a>
+            <a href="#testimonios" class="mobile-nav-link">8. Lo que Dicen Nuestros Clientes</a>
+            <a href="#contacto" class="btn-wa-green mobile-cta">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94z"/>
+                </svg>
+                <span>Ir a WhatsApp / Contacto</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. INICIO (HERO + SOCIAL PROOF) -->
+        <section id="inicio" class="hero">
+            <div class="hero-bg-glow" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge fade-in-up">
+                        <span class="badge-dot"></span>
+                        <span>✂️ Su confianza es nuestra prioridad</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Confecciones <span class="text-gradient glow-text">ROCKY</span><br>
+                        Uniformes <span class="text-accent">Hugo Dávila</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Elige el turno de tu hijo o hija, toca cada prenda para ver su precio por talla, agrégala al carrito y envía tu pedido listo por WhatsApp.
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#contacto" class="btn-wa-green btn-whatsapp-hero">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94zm5.45-7.45c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                            </svg>
+                            <span>Pedir por WhatsApp</span>
+                        </a>
+
+                        <a href="https://www.google.com/maps?q=-16.494836027844045,-68.10768258159092"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-secondary">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Ubicación del Taller</span>
+                        </a>
+                    </div>
+
+                    <!-- Botones vistosos y grandes para elegir Turno -->
+                    <div class="hero-quick-shifts">
+                        <a href="#turno-manana" class="shift-btn shift-btn-manana">
+                            <span class="shift-icon">☀️</span>
+                            <span class="shift-btn-text">
+                                <strong>Ver Turno Mañana</strong>
+                                <small>Ver prendas, precios y tallas</small>
+                            </span>
+                            <span class="shift-arrow">→</span>
+                        </a>
+                        <a href="#turno-tarde" class="shift-btn shift-btn-tarde">
+                            <span class="shift-icon">🌇</span>
+                            <span class="shift-btn-text">
+                                <strong>Ver Turno Tarde</strong>
+                                <small>Diseño distinto · Precios y tallas</small>
+                            </span>
+                            <span class="shift-arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual-wrapper">
+                    <div class="sphere" aria-hidden="true">
+                        <div class="sphere-inner"></div>
+                    </div>
+                    <img src="images/hero_visual.png" alt="Arte textil 3D de Confecciones ROCKY" class="hero-visual glow-primary">
+
+                    <div class="floating-tag tag-top-left glass-pill">
+                        <span>☀️ Turno Mañana</span>
+                        <small>Precios y tallas en cada prenda</small>
+                    </div>
+                    <div class="floating-tag tag-bottom-right glass-pill">
+                        <span>🌇 Turno Tarde</span>
+                        <small>Diseño exclusivo distinto</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Indicadores de confianza -->
+        <section class="social-proof" aria-label="Indicadores de confianza">
+            <div class="container">
+                <p class="social-proof-label">COLEGIO HUGO DÁVILA · TOCA CUALQUIER PRENDA PARA VER SUS TALLAS, PRECIO Y AGREGARLA AL CARRITO</p>
+                <div class="proof-stats-grid">
+                    <div class="proof-item glass-card reveal">
+                        <div class="proof-number">
+                            <span class="counter" data-target="12">0</span><span>+</span>
+                        </div>
+                        <div class="proof-text">Prendas Oficiales (Mañana y Tarde)</div>
+                    </div>
+                    <div class="proof-item glass-card reveal">
+                        <div class="proof-number">
+                            <span class="counter" data-target="500">0</span><span>+</span>
+                        </div>
+                        <div class="proof-text">Estudiantes Vestidos con Orgullo</div>
+                    </div>
+                    <div class="proof-item glass-card reveal">
+                        <div class="proof-number">
+                            <span class="counter" data-target="100">0</span><span>%</span>
+                        </div>
+                        <div class="proof-text">Confección Propia &amp; Entalle Seguro</div>
+                    </div>
+                    <div class="proof-item glass-card reveal">
+                        <div class="proof-number">
+                            <span class="counter" data-target="2">0</span>
+                        </div>
+                        <div class="proof-text">Líneas Distintas: Mañana y Tarde</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. COLECCIONES (SHOWCASE COMPARATIVO) -->
+        <section id="colecciones" class="section showcase-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-tag">
+                        <span>✨ 02 · COLECCIONES</span>
+                    </div>
+                    <h2 class="section-title">Dos Colecciones, <span class="text-gradient">Un Solo Estándar de Calidad</span></h2>
+                    <p class="section-subtitle">
+                        Conoce cómo diferenciamos visualmente la línea formal y deportiva de cada turno para que el estudiante lleve exactamente el uniforme correspondiente.
+                    </p>
+                </div>
+
+                <div class="showcase-grid">
+                    <article class="showcase-card glass-card reveal"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Ampliar imagen de Colección Turno Mañana"
+                             data-lightbox-img="images/showcase_1.png"
+                             data-lightbox-title="Colección Completa · Turno Mañana"
+                             data-lightbox-desc="Incluye chompa, guardapolvo, corbata de mujer y varón, conjunto deportivo, polera y short bajo los códigos exactos del turno mañana."
+                             data-lightbox-href="#turno-manana"
+                             data-lightbox-btn="Ir a Turno Mañana →">
+                        <div class="showcase-img-wrap">
+                            <img src="images/showcase_1.png" alt="Colección Completa Turno Mañana Confecciones ROCKY" class="showcase-img">
+                            <span class="showcase-badge">☀️ Turno Mañana</span>
+                            <span class="showcase-zoom-hint">🔍 Tocar para ampliar</span>
+                        </div>
+                        <div class="showcase-body">
+                            <h3>Línea Formal y Diaria · Mañana</h3>
+                            <p>
+                                Incluye chompa, guardapolvo, corbata de mujer y varón, conjunto deportivo, polera y short bajo los códigos exactos del turno mañana.
+                            </p>
+                            <div class="showcase-meta">
+                                <span>6 prendas disponibles</span>
+                                <a href="#turno-manana" class="shift-btn shift-btn-manana showcase-cta-btn">
+                                    <span>☀️ Ver Turno Mañana</span>
+                                    <span class="shift-arrow">→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="showcase-card glass-card reveal"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Ampliar imagen de Colección Turno Tarde"
+                             data-lightbox-img="images/showcase_2.png"
+                             data-lightbox-title="Colección Completa · Turno Tarde"
+                             data-lightbox-desc="Conjunto deportivo, polera, short, chompa, guardapolvo y corbata de varón con la identidad y colores propios del turno tarde."
+                             data-lightbox-href="#turno-tarde"
+                             data-lightbox-btn="Ir a Turno Tarde →">
+                        <div class="showcase-img-wrap">
+                            <img src="images/showcase_2.png" alt="Colección Completa Turno Tarde Confecciones ROCKY" class="showcase-img">
+                            <span class="showcase-badge badge-tarde">🌇 Turno Tarde</span>
+                            <span class="showcase-zoom-hint">🔍 Tocar para ampliar</span>
+                        </div>
+                        <div class="showcase-body">
+                            <h3>Línea Completa · Turno Tarde</h3>
+                            <p>
+                                Conjunto deportivo, polera, short, chompa, guardapolvo y corbata de varón con la identidad y colores propios del turno tarde.
+                            </p>
+                            <div class="showcase-meta">
+                                <span>Diseño diferenciado</span>
+                                <a href="#turno-tarde" class="shift-btn shift-btn-tarde showcase-cta-btn">
+                                    <span>🌇 Ver Turno Tarde</span>
+                                    <span class="shift-arrow">→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. TURNO MAÑANA (PRENDA + PRECIOS + TALLAS + AGREGAR AL CARRITO) -->
+        <section id="turno-manana" class="section shift-section shift-manana">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-tag">
+                        <span>☀️ 03 · TURNO MAÑANA</span>
+                    </div>
+                    <h2 class="section-title">Uniformes <span class="text-gradient">Turno Mañana</span></h2>
+                    <p class="section-subtitle">
+                        Toca cualquier prenda para voltearla, elegir la <strong>talla</strong> (puedes agregar varias tallas diferentes) y tocar <strong>Agregar al Carrito</strong>.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- 1. Chompa Mañana -->
+                    <div class="service-card-flip product-card reveal" data-shift="Turno Mañana" data-product="Chompa" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge">☀️ Turno Mañana</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/service_1.png"
+                                     data-images="images/service_1.png, images/service_1_espalda.png, images/service_1_detalle.png"
+                                     alt="Chompa Escolar Turno Mañana Colegio Hugo Dávila"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Chompa</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card">
+                                <div class="back-top-bar">
+                                    <span class="back-badge">☀️ Turno Mañana</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Chompa Oficial</h3>
+                                <p class="service-description">Lana de primera con bordado y vivos reglamentarios; no pierde color ni se estira.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="S" data-price="120"><span>S</span><strong>120 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="120"><span>M</span><strong>120 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="130"><span>L</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="140"><span>XL</span><strong>140 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 120 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Guardapolvo Mañana -->
+                    <div class="service-card-flip product-card reveal" data-shift="Turno Mañana" data-product="Guardapolvo" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge">☀️ Turno Mañana</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/service_2.png"
+                                     data-images="images/service_2.png, images/service_2_espalda.png, images/service_2_detalle.png"
+                                     alt="Guardapolvo Escolar Turno Mañana Colegio Hugo Dávila"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Guardapolvo</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card">
+                                <div class="back-top-bar">
+                                    <span class="back-badge">☀️ Turno Mañana</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Guardapolvo Clásico</h3>
+                                <p class="service-description">Tela fresca de fácil planchado con costuras reforzadas y bolsillos amplios.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="50"><span>14</span><strong>50 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="55"><span>S</span><strong>55 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="60"><span>M</span><strong>60 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="65"><span>L</span><strong>65 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="75"><span>XL</span><strong>75 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 60 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Corbata de Mujer y Varón Mañana -->
+                    <div class="service-card-flip product-card reveal" data-shift="Turno Mañana" data-product="Corbata" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge">☀️ Turno Mañana</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/service_3.png"
+                                     data-images="images/service_3.png, images/service_3_detalle.png"
+                                     alt="Corbata de Mujer y Varón Turno Mañana"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y modelos ↻</span>
+                                    <h3 class="service-title-front">Corbata Mujer y Varón</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card">
+                                <div class="back-top-bar">
+                                    <span class="back-badge">☀️ Turno Mañana</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Corbata Mujer y Varón</h3>
+                                <p class="service-description">Acabado elegante para mujer o varón con los colores oficiales del turno mañana.</p>
+                                <p class="select-size-label">1. Elige el modelo:</p>
+                                <div class="size-chips-grid size-chips-2col">
+                                    <button type="button" class="size-chip active" data-size="Mujer" data-price="15"><span>Mujer</span><strong>15 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="Varón" data-price="15"><span>Varón</span><strong>15 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 15 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Conjunto Deportivo Mañana -->
+                    <div class="service-card-flip product-card reveal" data-shift="Turno Mañana" data-product="Conjunto Deportivo" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge">☀️ Turno Mañana</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/service_4.png"
+                                     data-images="images/service_4.png, images/service_4_espalda.png, images/service_4_detalle.png"
+                                     alt="Conjunto Deportivo Turno Mañana"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Conjunto Deportivo</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card">
+                                <div class="back-top-bar">
+                                    <span class="back-badge">☀️ Turno Mañana</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Conjunto Deportivo</h3>
+                                <p class="service-description">Chaqueta y buzo ambos con bordado y combinado del colegio en tela piqué de primera.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="125"><span>14</span><strong>125 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="130"><span>S</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="130"><span>M</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="130"><span>L</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="140"><span>XL</span><strong>140 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 130 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Polera Mañana -->
+                    <div class="service-card-flip product-card reveal" data-shift="Turno Mañana" data-product="Polera" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge">☀️ Turno Mañana</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/service_5.png"
+                                     data-images="images/service_5.png, images/service_5_espalda.png, images/service_5_detalle.png"
+                                     alt="Polera Escolar Turno Mañana"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Polera</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card">
+                                <div class="back-top-bar">
+                                    <span class="back-badge">☀️ Turno Mañana</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Polera Oficial</h3>
+                                <p class="service-description">Con bordado y cinta, confeccionada en tela de algodón vanisado de primera.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="55"><span>14</span><strong>55 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="60"><span>S</span><strong>60 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="65"><span>M</span><strong>65 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="65"><span>L</span><strong>65 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="70"><span>XL</span><strong>70 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 65 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Short Mañana -->
+                    <div class="service-card-flip product-card reveal" data-shift="Turno Mañana" data-product="Corto / Short" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge">☀️ Turno Mañana</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/service_6.png"
+                                     data-images="images/service_6.png, images/service_6_espalda.png, images/service_6_detalle.png"
+                                     alt="Short Deportivo Turno Mañana"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Short / Corto</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card">
+                                <div class="back-top-bar">
+                                    <span class="back-badge">☀️ Turno Mañana</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Short / Corto / Calza</h3>
+                                <p class="service-description">Con bordado y cinta en tela de algodón vanisado de primera, costuras dobles.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="30"><span>14</span><strong>30 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="30"><span>S</span><strong>30 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="35"><span>M</span><strong>35 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="35"><span>L</span><strong>35 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="40"><span>XL</span><strong>40 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 35 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separador visual entre los dos sectores -->
+        <div class="shift-divider" aria-hidden="true">
+            <div class="container">
+                <div class="divider-line">
+                    <span class="divider-pill">Línea Separada · Diseños y Colores Distintos al Turno Mañana</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. TURNO TARDE (PRENDA + PRECIOS + TALLAS + AGREGAR AL CARRITO) -->
+        <section id="turno-tarde" class="section shift-section shift-tarde">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-tag section-tag-tarde">
+                        <span>🌇 04 · TURNO TARDE</span>
+                    </div>
+                    <h2 class="section-title">Uniformes <span class="text-gradient-tarde">Turno Tarde</span></h2>
+                    <p class="section-subtitle">
+                        Diseños exclusivos del <strong>Turno Tarde</strong> (distintos al turno mañana, con los mismos precios accesibles). Toca cada prenda para elegir su talla y agregarla al carrito.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- 1. Chompa Tarde -->
+                    <div class="service-card-flip tarde-card product-card reveal" data-shift="Turno Tarde" data-product="Chompa" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge badge-tarde">🌇 Turno Tarde</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/tarde_1.png"
+                                     data-images="images/tarde_1.png, images/tarde_1_espalda.png, images/tarde_1_detalle.png"
+                                     alt="Chompa Escolar Turno Tarde Colegio Hugo Dávila"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Chompa</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card glass-card-tarde">
+                                <div class="back-top-bar">
+                                    <span class="back-badge back-badge-tarde">🌇 Turno Tarde</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Chompa Turno Tarde</h3>
+                                <p class="service-description">Diseño propio del turno tarde en lana de primera con bordado y vivos; no se estira.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="S" data-price="120"><span>S</span><strong>120 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="120"><span>M</span><strong>120 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="130"><span>L</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="140"><span>XL</span><strong>140 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 120 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Guardapolvo Tarde -->
+                    <div class="service-card-flip tarde-card product-card reveal" data-shift="Turno Tarde" data-product="Guardapolvo" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge badge-tarde">🌇 Turno Tarde</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/tarde_2.png"
+                                     data-images="images/tarde_2.png, images/tarde_2_espalda.png, images/tarde_2_detalle.png"
+                                     alt="Guardapolvo Escolar Turno Tarde Colegio Hugo Dávila"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Guardapolvo</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card glass-card-tarde">
+                                <div class="back-top-bar">
+                                    <span class="back-badge back-badge-tarde">🌇 Turno Tarde</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Guardapolvo Turno Tarde</h3>
+                                <p class="service-description">Modelo específico del turno tarde, tela fresca lavable y acabados prolijos.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="50"><span>14</span><strong>50 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="55"><span>S</span><strong>55 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="60"><span>M</span><strong>60 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="65"><span>L</span><strong>65 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="75"><span>XL</span><strong>75 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 60 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Corbata de Varón Tarde (solo varón) -->
+                    <div class="service-card-flip tarde-card product-card reveal" data-shift="Turno Tarde" data-product="Corbata de Varón" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge badge-tarde">🌇 Turno Tarde</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/tarde_3.png"
+                                     data-images="images/tarde_3.png, images/tarde_3_detalle.png"
+                                     alt="Corbata de Varón Turno Tarde"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precio ↻</span>
+                                    <h3 class="service-title-front">Corbata de Varón</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card glass-card-tarde">
+                                <div class="back-top-bar">
+                                    <span class="back-badge back-badge-tarde">🌇 Turno Tarde</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Corbata de Varón</h3>
+                                <p class="service-description">Versión exclusiva del turno tarde para varón, distinta al uniforme de la mañana.</p>
+                                <p class="select-size-label">1. Modelo único disponible:</p>
+                                <div class="size-chips-grid size-chips-1col">
+                                    <button type="button" class="size-chip active" data-size="Varón" data-price="15"><span>Corbata de Varón</span><strong>15 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 15 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Conjunto Deportivo Tarde -->
+                    <div class="service-card-flip tarde-card product-card reveal" data-shift="Turno Tarde" data-product="Conjunto Deportivo" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge badge-tarde">🌇 Turno Tarde</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/tarde_4.png"
+                                     data-images="images/tarde_4.png, images/tarde_4_espalda.png, images/tarde_4_detalle.png"
+                                     alt="Conjunto Deportivo Turno Tarde"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Conjunto Deportivo</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card glass-card-tarde">
+                                <div class="back-top-bar">
+                                    <span class="back-badge back-badge-tarde">🌇 Turno Tarde</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Conjunto Deportivo Tarde</h3>
+                                <p class="service-description">Chaqueta y buzo con bordado y combinado propio del turno tarde en tela piqué de primera.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="125"><span>14</span><strong>125 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="130"><span>S</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="130"><span>M</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="130"><span>L</span><strong>130 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="140"><span>XL</span><strong>140 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 130 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Polera Tarde -->
+                    <div class="service-card-flip tarde-card product-card reveal" data-shift="Turno Tarde" data-product="Polera" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge badge-tarde">🌇 Turno Tarde</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/tarde_5.png"
+                                     data-images="images/tarde_5.png, images/tarde_5_espalda.png, images/tarde_5_detalle.png"
+                                     alt="Polera Escolar Turno Tarde"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Polera</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card glass-card-tarde">
+                                <div class="back-top-bar">
+                                    <span class="back-badge back-badge-tarde">🌇 Turno Tarde</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Polera Turno Tarde</h3>
+                                <p class="service-description">Modelo oficial de la tarde en algodón vanisado de primera con bordado y cinta.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="55"><span>14</span><strong>55 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="60"><span>S</span><strong>60 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="65"><span>M</span><strong>65 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="65"><span>L</span><strong>65 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="70"><span>XL</span><strong>70 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 65 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Short Tarde -->
+                    <div class="service-card-flip tarde-card product-card reveal" data-shift="Turno Tarde" data-product="Corto / Short" tabindex="0">
+                        <div class="service-card-inner">
+                            <div class="service-card-front">
+                                <span class="card-shift-badge badge-tarde">🌇 Turno Tarde</span>
+                                <span class="front-cart-badge" hidden></span>
+                                <img src="images/tarde_6.png"
+                                     data-images="images/tarde_6.png, images/tarde_6_espalda.png, images/tarde_6_detalle.png"
+                                     alt="Short Deportivo Turno Tarde"
+                                     class="service-image">
+                                <div class="service-overlay">
+                                    <span class="card-hint">👆 Toca para ver precios y tallas ↻</span>
+                                    <h3 class="service-title-front">Short / Corto</h3>
+                                </div>
+                            </div>
+                            <div class="service-card-back glass-card glass-card-tarde">
+                                <div class="back-top-bar">
+                                    <span class="back-badge back-badge-tarde">🌇 Turno Tarde</span>
+                                    <button type="button" class="card-flip-back-btn">← Volver</button>
+                                </div>
+                                <h3 class="service-title-back">Short / Corto / Calza</h3>
+                                <p class="service-description">A juego con el turno tarde en algodón vanisado de primera con bordado y cinta.</p>
+                                <p class="select-size-label">1. Elige la talla:</p>
+                                <div class="size-chips-grid">
+                                    <button type="button" class="size-chip" data-size="14" data-price="30"><span>14</span><strong>30 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="S" data-price="30"><span>S</span><strong>30 Bs</strong></button>
+                                    <button type="button" class="size-chip active" data-size="M" data-price="35"><span>M</span><strong>35 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="L" data-price="35"><span>L</span><strong>35 Bs</strong></button>
+                                    <button type="button" class="size-chip" data-size="XL" data-price="40"><span>XL</span><strong>40 Bs</strong></button>
+                                </div>
+                                <div class="card-cart-action-row">
+                                    <div class="qty-stepper" aria-label="Cantidad">
+                                        <button type="button" class="qty-btn card-qty-minus" aria-label="Restar">−</button>
+                                        <span class="qty-value card-qty-value">1</span>
+                                        <button type="button" class="qty-btn card-qty-plus" aria-label="Sumar">+</button>
+                                    </div>
+                                    <button type="button" class="btn-add-cart">🛒 Agregar al Carrito · 35 Bs</button>
+                                </div>
+                                <p class="card-added-note" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CONTACTO (RESUMEN DEL PEDIDO + ARMA TU CONSULTA RÁPIDA PRIMERO Y MÁS VISTOSA) -->
+        <section id="contacto" class="section cta-final-section">
+            <div class="cta-radial-bg" aria-hidden="true"></div>
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-tag">
+                        <span>📍 05 · CONTACTO DIRECTO</span>
+                    </div>
+                    <h2 class="section-title">Envía tu Pedido o Consulta del <span class="text-gradient">Hugo Dávila</span></h2>
+                    <p class="section-subtitle">
+                        Revisa lo que escogiste en tu carrito, escribe tu nombre y envía todo tu pedido sumado a nuestro WhatsApp en un solo paso.
+                    </p>
+                </div>
+
+                <div class="cta-final-grid">
+                    <!-- PRIMERO: Resumen de tu Pedido + Arma tu Consulta Rápida unificados -->
+                    <form id="whatsappOrderForm" class="order-form order-form-featured glass-card reveal">
+                        <div class="featured-form-badge">⚡ Paso Final · Resumen y Envío por WhatsApp</div>
+                        <h3>Arma tu Consulta Rápida</h3>
+                        <p class="form-desc">Aquí se suman todas tus prendas y tallas escogidas. Ajusta o quita cualquier prenda antes de enviar.</p>
+
+                        <!-- Resumen interactivo del Carrito integrado -->
+                        <div class="form-calc-preview" id="formCalcPreview">
+                            <div class="form-calc-header">
+                                <strong>🛒 Resumen de tu Pedido</strong>
+                                <button type="button" class="btn-clear-inline" id="clearCartBtn">Vaciar carrito</button>
+                            </div>
+                            <ul class="cart-items-list cart-items-compact" id="cartItemsList">
+                                <li class="cart-empty-state">
+                                    Aún no agregaste prendas. Toca cualquier producto en <a href="#turno-manana">Turno Mañana</a> o <a href="#turno-tarde">Turno Tarde</a>.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerName">Tu Nombre</label>
+                            <input type="text" id="customerName" name="customerName" placeholder="Ej. María Quispe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="shiftSelect">Turno de Consulta (si no agregaste prendas)</label>
+                            <select id="shiftSelect" name="shiftSelect" required>
+                                <option value="Turno Mañana">☀️ Turno Mañana</option>
+                                <option value="Turno Tarde">🌇 Turno Tarde (Diseño distinto)</option>
+                                <option value="Ambos Turnos">☀️🌇 Ambos Turnos</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="orderNotes">Comentario o Detalle Adicional (Opcional)</label>
+                            <textarea id="orderNotes" name="orderNotes" rows="2" placeholder="Ej. Para recoger el sábado, consulta por tallas especiales..."></textarea>
+                        </div>
+
+                        <!-- Precio final al lado del botón Enviar Pedido por WhatsApp -->
+                        <div class="form-final-action-row">
+                            <div class="final-total-pill">
+                                <span>Precio Final:</span>
+                                <strong id="formCalcTotal">0 Bs</strong>
+                            </div>
+                            <button type="submit" class="btn-wa-green btn-wa-pulse btn-large form-submit">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94zm5.45-7.45c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                                </svg>
+                                <span>Enviar Pedido por WhatsApp →</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- DESPUÉS: Hablar por WhatsApp, Abrir Ubicación y Dirección del Taller -->
+                    <div class="cta-final-info reveal">
+                        <div class="cta-buttons-stack">
+                            <a href="https://wa.me/59179133265?text=Hola%20Confecciones%20ROCKY%2C%20quiero%20hacer%20un%20pedido%20de%20uniformes%20del%20Colegio%20Hugo%20D%C3%A1vila."
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               id="directWhatsappBtn"
+                               class="btn-wa-simple">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94zm5.45-7.45c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                                </svg>
+                                <span>Hablar por WhatsApp (+591 79133265)</span>
+                            </a>
+
+                            <a href="https://www.google.com/maps?q=-16.494836027844045,-68.10768258159092"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn-secondary btn-large">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <span>Abrir Ubicación del Taller en Google Maps</span>
+                            </a>
+                        </div>
+
+                        <div class="location-card glass-card">
+                            <div class="location-row">
+                                <div>
+                                    <span class="loc-label">Dirección del Taller</span>
+                                    <strong class="loc-address">San Antonio Alto, Urbanización Forno, Calle 5</strong>
+                                </div>
+                                <a href="mailto:roxanacarvajal122@gmail.com" class="email-badge">
+                                    ✉️ roxanacarvajal122@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EL TALLER (SOBRE MÍ) -->
+        <section id="el-taller" class="section about-section">
+            <div class="container">
+                <div class="about-grid glass-card reveal">
+                    <div class="about-image-col">
+                        <div class="about-image-frame glow-primary">
+                            <img src="images/about_image.png" alt="Taller de confección de Confecciones ROCKY" class="about-image">
+                        </div>
+                        <div class="about-badge-card">
+                            <img src="images/logo.png" alt="Emblema Confecciones ROCKY" width="44" height="44">
+                            <div>
+                                <strong>Taller Propio</strong>
+                                <span>San Antonio Alto · Urb. Forno, Calle 5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text-col">
+                        <div class="section-tag">
+                            <span>🧵 06 · EL TALLER</span>
+                        </div>
+                        <h2 class="section-title about-title">Detrás de <span class="text-gradient">Confecciones ROCKY</span></h2>
+                        <p>
+                            Hola, soy <strong>Roxana Carvajal</strong>, fundadora de <strong>Confecciones ROCKY</strong>. Cada uniforme que sale de nuestras máquinas lleva años de oficio, dedicación personal y el compromiso firme de nuestro lema: <em>"Su confianza es nuestra prioridad"</em>.
+                        </p>
+                        <p>
+                            Conocemos exactamente los requerimientos de vestimenta del <strong>Colegio Hugo Dávila</strong> tanto para el <strong>Turno Mañana</strong> como para el <strong>Turno Tarde</strong>. Trabajamos con tela piqué de primera, algodón vanisado y lana de primera calidad para que duren todo el año escolar.
+                        </p>
+
+                        <div class="about-contact-chips">
+                            <a href="#contacto" class="contact-chip contact-chip-wa">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94z"/></svg>
+                                <span>+591 79133265</span>
+                            </a>
+                            <a href="mailto:roxanacarvajal122@gmail.com" class="contact-chip">
+                                <span>✉️</span>
+                                <span>roxanacarvajal122@gmail.com</span>
+                            </a>
+                            <a href="https://www.google.com/maps?q=-16.494836027844045,-68.10768258159092" target="_blank" rel="noopener noreferrer" class="contact-chip">
+                                <span>📍</span>
+                                <span>Abrir Ubicación del Taller</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. EL PROCESO CREATIVO -->
+        <section id="proceso" class="section process-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-tag">
+                        <span>🪡 07 · EL PROCESO CREATIVO</span>
+                    </div>
+                    <h2 class="section-title">Cómo Creamos <span class="text-gradient">Cada Uniforme</span></h2>
+                    <p class="section-subtitle">
+                        Más que vender ropa escolar, cuidamos cada puntada en nuestro taller para que tu inversión dure todo el año escolar.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-step glass-card reveal">
+                        <span class="step-num">01</span>
+                        <h3>Asesoría por Turno</h3>
+                        <p>Confirmamos si el estudiante pertenece al Turno Mañana o Turno Tarde del Colegio Hugo Dávila para asegurar el diseño exacto.</p>
+                    </div>
+                    <div class="process-step glass-card reveal">
+                        <span class="step-num">02</span>
+                        <h3>Telas de Primera</h3>
+                        <p>Elegimos tela piqué de primera, algodón vanisado y lana de primera que no pierden el color ni se deforman con el uso diario.</p>
+                    </div>
+                    <div class="process-step glass-card reveal">
+                        <span class="step-num">03</span>
+                        <h3>Corte y Bordado</h3>
+                        <p>Trazado personalizado, bordados nítidos y costuras reforzadas en nuestro taller para mujer, hombre, niñas y niños.</p>
+                    </div>
+                    <div class="process-step glass-card reveal">
+                        <span class="step-num">04</span>
+                        <h3>Entrega y Confianza</h3>
+                        <p>Probamos la prenda contigo en el taller o coordinamos tu entrega con garantía de satisfacción.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. LO QUE DICEN NUESTROS CLIENTES -->
+        <section id="testimonios" class="section testimonials-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-tag">
+                        <span>⭐ 08 · FAMILIAS SATISFECHAS</span>
+                    </div>
+                    <h2 class="section-title">Lo que Dicen <span class="text-gradient">Nuestros Clientes</span></h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card glass-card reveal">
+                        <div class="quote-mark" aria-hidden="true">“</div>
+                        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="testimonial-text">
+                            Compré todo el uniforme del turno mañana para mi hijo en el Hugo Dávila. El guardapolvo y el conjunto deportivo salieron buenísimos, intactos todo el año.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">CM</div>
+                            <div>
+                                <strong>Claudia Mendoza</strong>
+                                <span>Madre de familia · Turno Mañana</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card glass-card reveal">
+                        <div class="quote-mark" aria-hidden="true">“</div>
+                        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="testimonial-text">
+                            Me encantó que conocen al detalle la diferencia entre el uniforme de la mañana y el de la tarde. La chompa y la corbata de mi hija quedaron perfectas.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JR</div>
+                            <div>
+                                <strong>Jorge Ramírez</strong>
+                                <span>Padre de familia · Turno Tarde</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card glass-card reveal">
+                        <div class="quote-mark" aria-hidden="true">“</div>
+                        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="testimonial-text">
+                            Atención muy amable y directa de la señora Roxana. Llegamos fácil a San Antonio Alto y nos entregaron polera y short a medida sin demoras.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">LP</div>
+                            <div>
+                                <strong>Lucía Paredes</strong>
+                                <span>Madre de familia · Colegio Hugo Dávila</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-row">
+                        <img src="images/logo.png" alt="Confecciones ROCKY" class="footer-logo">
+                        <span>Confecciones <strong>ROCKY</strong></span>
+                    </div>
+                    <p class="footer-tagline">Su confianza es nuestra prioridad.</p>
+                    <p class="footer-desc">Especialistas en uniformes escolares para el Colegio Hugo Dávila (Turno Mañana y Turno Tarde).</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">1. Inicio</a></li>
+                        <li><a href="#colecciones">2. Colecciones</a></li>
+                        <li><a href="#turno-manana">3. Turno Mañana</a></li>
+                        <li><a href="#turno-tarde">4. Turno Tarde</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Más Secciones</h4>
+                    <ul>
+                        <li><a href="#contacto">5. Contacto</a></li>
+                        <li><a href="#el-taller">6. El Taller</a></li>
+                        <li><a href="#proceso">7. El Proceso Creativo</a></li>
+                        <li><a href="#testimonios">8. Lo que Dicen Nuestros Clientes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contacto &amp; Taller</h4>
+                    <ul>
+                        <li><a href="#contacto">WhatsApp: +591 79133265</a></li>
+                        <li><a href="mailto:roxanacarvajal122@gmail.com">roxanacarvajal122@gmail.com</a></li>
+                        <li><span>San Antonio Alto, Urb. Forno, Calle 5</span></li>
+                        <li><a href="https://www.google.com/maps?q=-16.494836027844045,-68.10768258159092" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="currentYear">2026</span> Confecciones ROCKY. Todos los derechos reservados.</p>
+                <p>San Antonio Alto, Urb. Forno, Calle 5 · La Paz, Bolivia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notificación Toast animada al agregar al carrito -->
+    <div id="cartToast" class="cart-toast" role="status" aria-live="polite" hidden>
+        <span class="cart-toast-icon">✅</span>
+        <div class="cart-toast-text">
+            <strong id="cartToastTitle">¡Agregado al carrito!</strong>
+            <small id="cartToastSub"></small>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal para ampliar imagen de Colecciones -->
+    <div id="collectionLightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="lightbox-content glass-card">
+            <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Cerrar imagen ampliada">✕ Cerrar</button>
+            <img src="" alt="" id="lightboxImg" class="lightbox-img">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+                <a href="#turno-manana" id="lightboxActionBtn" class="btn-primary">Ver Prendas →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barra flotante de carrito (grande y vistosa en color naranja) -->
+    <a href="#contacto" class="floating-cart-pill" id="floatingCartPill" aria-label="Ver tu carrito y enviar pedido">
+        <span class="floating-cart-icon">🛒</span>
+        <span class="floating-cart-text">
+            <strong id="floatingCartCount">Mi Carrito (0)</strong>
+            <small id="floatingCartTotal">0 Bs · Ver pedido</small>
+        </span>
+    </a>
+
+    <!-- Botón flotante verde de WhatsApp (redirige a Contacto Directo) -->
+    <a href="#contacto"
+       class="floating-whatsapp"
+       aria-label="Ir a Contacto Directo por WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.94-9.94 2.65 0 5.15 1.03 7.03 2.91a9.87 9.87 0 0 1 2.91 7.03c0 5.48-4.46 9.94-9.94 9.94zm5.45-7.45c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+        </svg>
+        <span class="floating-wa-tooltip">Ir a WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                document.querySelectorAll('.reveal:not(.animate-in)').forEach(function (el) {
+                    var rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight + 120) {
+                        el.classList.add('animate-in');
+                    }
+                });
+            }, 900);
+        });
+    </script>
+</body>
+</html>
